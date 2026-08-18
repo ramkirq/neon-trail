@@ -1,6 +1,6 @@
 revolte:
   version: '1.0'
-  project: Neon Trail
+  project: "Ramki's Neon Trail 101"
   appName: neon-trail
   config:
     codeReview:
